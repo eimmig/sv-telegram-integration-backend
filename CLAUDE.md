@@ -95,6 +95,9 @@ Uma feature deste serviço só está `done` quando (done only when):
       `language_code` simulado (pelo menos dois dos três locales).
 - [ ] `Delivery Reviewer` e `Test Suite Auditor` rodados contra a feature (ver
       `../../docs/AGENT-SKILLS.md`).
+- [ ] Revisão de segurança (skill `security-review`) rodada contra a branch da story antes do
+      merge em `develop`: achado alto ou crítico corrigido na própria feature, os demais viram
+      feature no backlog (ver `../../docs/habilidades-do-agente.md`, "Revisão de segurança").
 - [ ] `CHANGELOG.md` deste serviço tem uma entrada em `[Unreleased]` descrevendo a mudança.
 - [ ] `feature_list.json` atualizado com status e evidência.
 - [ ] `../../feature_list.json` (raiz) atualizado se este foi o marco que fecha `epic-005`.

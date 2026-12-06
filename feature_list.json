@@ -778,6 +778,21 @@
       ],
       "jira": "SV-874",
       "evidence": "Entregue em 2026-11-16 (feature/SV-874, PR #69). Regras mais gerais de valor e odd; odd sem marca so quando sobra um unico valor (senao o bot pergunta); valores removidos antes da casa. 6 testes novos, ./init.sh verde (149 testes, cobertura 100%). Medicao em evidencias/20261116-telegram-feat019 (antes = v0.3.0, depois = imagem nova): controle 2, escrito antes da mudanca, odd errada 11 -> 2. Auto-revisao (Delivery Reviewer e Test Suite Auditor em modo curto, independencia reduzida)."
+    },
+    {
+      "id": "feat-020",
+      "name": "Multiplas pelo Telegram",
+      "goal": "Registrar multiplas mandando a foto ou o texto do bilhete ao bot.",
+      "scope": "Extracao das pernas (esporte, times, mercado, escolha, linha, odd da perna quando houver) e da odd total; confirmacao das pernas antes do registro (aproveitando feat-018); ajuste do fluxo do n8n se a conversa exigir; conjunto de controle de multiplas escrito antes do ajuste e nunca usado para ajustar (mesma regra do controle 2); bilhetes reais de multipla fornecidos pelo usuario.",
+      "description": "Apostas multiplas e linha (pedido do usuario, 2026-12-05). Decisoes do usuario em 2026-12-05: bilhete com uma ou mais selecoes (simples = uma selecao); odd por perna opcional; PRE/LIVE fica no bilhete; liquidacao tambem pelo valor de retorno (linha asiatica de quarto e cashout); Telegram aceita multipla. Ler multipla por OCR e bem mais dificil que simples; por isso depende da confirmacao dos campos.",
+      "dependencies": [
+        "feat-018"
+      ],
+      "plan_review": "",
+      "status": "not-started",
+      "subtasks": [],
+      "jira": "",
+      "evidence": ""
     }
   ]
 }
